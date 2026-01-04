@@ -1,0 +1,11 @@
+
+
+services:
+  provatopiadb:
+    image: postgres
+    ports:
+      - 5433:5432
+    environment:
+      - POSTGRES_USER=adminprovatopia
+      - POSTGRES_PASSWORD=adminprovatopia321
+      - POSTGRES_DB=adminprovatopiadb
