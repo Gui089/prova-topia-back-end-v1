@@ -14,7 +14,8 @@ public class SecutiryConfig {
     http.csrf(csrf -> csrf.disable())
         .authorizeHttpRequests(auth -> {
           auth.requestMatchers("/user").permitAll()
-          .requestMatchers("/error").permitAll();
+          .requestMatchers("/error").permitAll()
+          .requestMatchers("/login").permitAll();
           auth.anyRequest().authenticated();
         });
     return http.build();
